@@ -1,0 +1,43 @@
+:root{--roze:#f7d6e0;--roze-d:#c9718f;--creme:#fff8f3;--tekst:#5a3a45;--lint:#e8a0b8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:Quicksand,sans-serif;font-size:1.1rem;line-height:1.6;color:var(--tekst);background-color:var(--creme);
+ background-image:radial-gradient(circle,#f7c6d6 3px,transparent 4px),radial-gradient(circle,#fff 2px,transparent 3px),radial-gradient(circle,#fbe3c4 2px,transparent 3px);
+ background-size:70px 70px,70px 70px,70px 70px;background-position:0 0,35px 35px,35px 0}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;margin:.3em 0}
+.script{font-family:'Great Vibes',cursive;font-size:2.4rem;color:var(--roze-d);margin:0}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:99}
+#bloemen{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.bloem{position:absolute;top:-60px;width:var(--s);height:var(--s);animation:val var(--d) linear infinite,wieg 4s ease-in-out infinite alternate;animation-delay:var(--l),var(--l);opacity:.85}
+.bloem svg{width:100%;height:100%;animation:draai var(--r) linear infinite}
+@keyframes val{to{top:110vh}}
+@keyframes wieg{from{margin-left:-25px}to{margin-left:25px}}
+@keyframes draai{to{transform:rotate(360deg)}}
+.top{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 5%;background:rgba(255,248,243,.95);border-bottom:3px dotted var(--lint);backdrop-filter:blur(6px)}
+.logo{font-family:'Great Vibes',cursive;font-size:2rem;color:var(--roze-d);text-decoration:none}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:var(--tekst);text-decoration:none;font-weight:600;padding:8px 16px;border-radius:30px;border:2px solid transparent}
+nav a:hover,nav a:focus-visible,nav a.actief{background:var(--roze);border-color:var(--lint)}
+.menu-knop{display:none;font:inherit;background:var(--roze);border:2px solid var(--lint);border-radius:30px;padding:8px 16px;color:var(--tekst);cursor:pointer}
+main,footer{position:relative;z-index:1}
+.hero{text-align:center;padding:90px 5% 70px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.5rem);color:var(--roze-d)}
+.lead{max-width:600px;margin:12px auto 28px;font-size:1.25rem}
+.knoppen{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.knop{display:inline-block;background:var(--roze-d);color:#fff;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:40px;border:2px solid var(--roze-d);box-shadow:0 4px 0 #a5566f;transition:transform .2s}
+.knop:hover{transform:translateY(-3px)}.knop.licht{background:#fff;color:var(--roze-d)}
+.blok{margin:30px auto;max-width:1000px;padding:36px 5%;background:rgba(255,255,255,.92);border:3px double var(--lint);border-radius:28px;text-align:center}
+.blok.smal{max-width:700px}
+.blok h2{font-size:2.2rem;color:var(--roze-d)}
+.blok h2::after{content:'♡ ♡ ♡';display:block;font-size:.9rem;letter-spacing:6px;color:var(--lint)}
+.kaarten{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:20px}
+.kaart{background:var(--creme);border:2px solid var(--roze);border-radius:22px;padding:18px;transition:transform .25s}
+.kaart:hover{transform:rotate(-1.5deg) translateY(-4px)}
+.foto{height:130px;display:grid;place-items:center;font-size:3.5rem;background:var(--roze);border-radius:16px;margin-bottom:10px}
+.stappen{text-align:left;max-width:520px;margin:20px auto;padding-left:1.4em}
+.stappen li{margin:10px 0}
+a{color:var(--roze-d)}
+footer{text-align:center;padding:30px;margin-top:30px;background:var(--roze);border-top:3px dotted var(--lint)}
+:focus-visible{outline:3px solid var(--roze-d);outline-offset:2px}
+@media(max-width:700px){.menu-knop{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}}
+@media(prefers-reduced-motion:reduce){.bloem,.bloem svg{animation:none}html{scroll-behavior:auto}}

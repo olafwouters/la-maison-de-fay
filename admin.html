@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Foto's beheren · La Maison de Fay</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="collectie.css">
+</head>
+<body>
+<div id="bloemen" aria-hidden="true"></div>
+<header class="top"><a class="logo" href="index.html">La Maison de Fay</a><nav><a href="index.html">← Naar de website</a></nav></header>
+<main class="beheer">
+  <h1>Foto toevoegen 🎀</h1>
+  <p class="klein">Kies een foto, geef hem een naam en klik op Plaatsen. Na ongeveer 1 minuut staat hij op de website.</p>
+  <form id="formulier">
+    <label for="foto">Foto</label>
+    <input id="foto" type="file" accept="image/*" required>
+    <img id="voorbeeld" alt="Voorbeeld van de gekozen foto">
+    <label for="titel">Naam van het kledingstuk</label>
+    <input id="titel" type="text" maxlength="60" required>
+    <label for="tekst">Korte beschrijving (optioneel)</label>
+    <textarea id="tekst" rows="3" maxlength="200"></textarea>
+    <button class="knop" id="plaats" type="submit">Plaatsen</button>
+  </form>
+  <p id="status" role="status"></p>
+  <h2>Al geplaatst</h2>
+  <ul class="lijst" id="lijst"></ul>
+  <details>
+    <summary>Instellingen (eenmalig)</summary>
+    <label for="token">Toegangscode (token)</label>
+    <input id="token" type="password" autocomplete="off">
+    <p class="klein">De code wordt alleen in deze browser bewaard, niet op de website.</p>
+    <button class="knop" id="bewaar" type="button">Code opslaan</button>
+  </details>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>

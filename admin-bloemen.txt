@@ -1,0 +1,1 @@
+admin.html gebruikt geen script.js; de bloemetjes-achtergrond komt alleen op de hoofdpagina.

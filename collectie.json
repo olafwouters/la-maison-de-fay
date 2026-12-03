@@ -1,3 +1,10 @@
 {
- "items": []
+ "items": [
+  {
+   "foto": "images/1796283475421.jpg",
+   "titel": "About me!",
+   "tekst": "My about me.",
+   "datum": "2026-12-03"
+  }
+ ]
 }
